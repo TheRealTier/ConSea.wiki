@@ -3,7 +3,7 @@ Installing the ABAP part is fairly straight forward, if you are used to [SAPLink
 In the nugget there are three packages that contain the development objects:
 
 * **ZCONSEA**: main package with the default implementation and the starting transaction ZCONSEA.
-* **ZCONSEA_ADT_PLUGIN**: additional objects for communication with the ADT plugin part, contained in the folder "trunk" in the ConSea repository.
+* **ZCONSEA_ADT_PLUGIN**: additional objects for communication with the ADT plugin part, contained in the folder ["trunk"](https://github.com/TheRealTier/ConSea/tree/master/trunk) in the ConSea repository.
 * **ZCONSEA_SHARED_OBJECT_DATASTRE**: additional objects for using a Shared Object to speed up the initial loading time.  
     _Hint:_ The use of this speed-up features requires a Shared Object that is not contained in the      nugget. It seems that there is currently no SAPlink plugin for Shared Objects so this object need to be created by hand.
 
