@@ -6,3 +6,5 @@ ConSea lets you search and find public constants that are defined in ABAP classe
 * use of shared objects to speed up the initial loading of constants
 * double-click to copy the matching constant to the clipboard for inserting into the source
 * search view plug-in for Eclipse-based ABAP Development Tools
+
+See [Documentation](../Documentation) and [Installation](../Installation) for more.
