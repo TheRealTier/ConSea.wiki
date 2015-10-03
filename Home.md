@@ -7,4 +7,4 @@ ConSea lets you search and find public constants that are defined in ABAP classe
 * double-click to copy the matching constant to the clipboard for inserting into the source
 * search view plug-in for Eclipse-based ABAP Development Tools
 
-See [Documentation](https://github.com/TheRealTier/ConSea/wiki/Documentation) and [Installation](../Installation) for more.
+See [Documentation](https://github.com/TheRealTier/ConSea/wiki/Documentation) and [Installation](https://github.com/TheRealTier/ConSea/wiki/Installation) for more.
