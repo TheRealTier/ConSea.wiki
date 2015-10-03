@@ -6,3 +6,7 @@ In the nugget there are three packages that contain the development objects:
 * **ZCONSEA_ADT_PLUGIN**: additional objects for communication with the ADT plugin part, contained in the folder "trunk" in the ConSea repository.
 * **ZCONSEA_SHARED_OBJECT_DATASTRE**: additional objects for using a Shared Object to speed up the initial loading time.  
     _Hint:_ The use of this speed-up features requires a Shared Object that is not contained in the      nugget. It seems that there is currently no SAPlink plugin for Shared Objects so this object need to be created by hand.
+
+# Eclipse plugin part
+The ConSea ADT plugin can be found in the folder trunk in the ConSea repository.
+A detailed installation documentation is currently in the works. Until it is done, just 
