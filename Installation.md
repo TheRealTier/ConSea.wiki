@@ -8,5 +8,8 @@ In the nugget there are three packages that contain the development objects:
     _Hint:_ The use of this speed-up features requires a Shared Object that is not contained in the      nugget. It seems that there is currently no SAPlink plugin for Shared Objects so this object need to be created by hand.
 
 # Eclipse plugin part
-The ConSea ADT plugin can be found in the folder trunk in the ConSea repository.
-A detailed installation documentation is currently in the works. Until it is done, just 
+The ConSea ADT plugin can be found in this folder https://github.com/TheRealTier/ConSea/tree/master/bin/plugins.
+Just copy it into the dropins folder of your Eclipse installation.
+
+## Compatibility
+The Eclispe plugin works with **Mars** and **Luna**.
