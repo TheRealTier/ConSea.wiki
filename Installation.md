@@ -11,5 +11,9 @@ In the nugget there are three packages that contain the development objects:
 The ConSea ADT plugin can be found in this folder https://github.com/TheRealTier/ConSea/tree/master/bin/plugins.
 Just copy it into the dropins folder of your Eclipse installation.
 
+Also we offer a convenient way to install the plugin using our update site. Just select "Help -> Install new software..." and point to this site:
+
+**http://therealtier.github.io/ConSea/eclipseUpdateSite/**
+
 ## Compatibility
 The Eclispe plugin works with **Mars** and **Luna**.
